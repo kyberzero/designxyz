@@ -17,9 +17,9 @@ from chk_command import register_handlers as register_chk_handlers
 # Config
 API_ID = 21124241
 API_HASH = "b7ddce3d3683f54be788fddae73fa468"
-BOT_TOKEN = "8298932004:AAH-yIRuJ9jFoUnrOMvTPaa4EYiPBsQiImg" # Replace with your Bot Token
-ADMIN_ID = [8106201123, 1308204344, 7856977111, 7029965057, 5295792382, 1965289355] # Replace with your Admin ID(s)
-GROUP_ID = -1003105072248 # Replace with your Group ID
+BOT_TOKEN = "8032753292:AAHtssCh9bNZ5nsRYQaDqKSxyh-OYgB-LRw" # Replace with your Bot Token
+ADMIN_ID = [7292047135, 1308204344, 7856977111, 7029965057, 5295792382, 1965289355] # Replace with your Admin ID(s)
+GROUP_ID = -1002511471942 # Replace with your Group ID
 
 # Files
 PREMIUM_FILE = "premium.json"
